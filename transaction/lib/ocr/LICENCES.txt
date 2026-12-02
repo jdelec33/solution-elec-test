@@ -1,0 +1,3 @@
+Reconnaissance de texte hors ligne (rapports scannés et photos) :
+- tesseract.js 5.1.1 et tesseract.js-core 5.1.1, licence Apache 2.0 (LICENSE-tesseract.txt)
+- fra.traineddata (tessdata best_int, via @tesseract.js-data/fra 1.0.0), licence Apache 2.0

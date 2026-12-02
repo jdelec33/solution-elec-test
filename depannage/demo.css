@@ -44,3 +44,5 @@ body { padding-bottom: 64px; }
   font: 800 20px Lexend, system-ui, sans-serif; cursor: pointer; }
 #demo-go:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
 .demo-acc-note { margin: 14px 0 0; font-size: 14px; color: #B9B6CC; text-align: center; }
+#demo-pres { margin-left: 6px; min-height: 32px; padding: 4px 12px; border: 1px solid rgba(255,255,255,.5); border-radius: 999px;
+  background: transparent; color: #fff; font: 600 13px Lexend, system-ui, sans-serif; cursor: pointer; }

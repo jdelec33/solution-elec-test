@@ -25,3 +25,22 @@ body { padding-bottom: 64px; }
   font: 600 16px Lexend, system-ui, sans-serif; cursor: pointer;
 }
 .demo-carte button:focus-visible { outline: 3px solid #1D1736; outline-offset: 2px; }
+
+/* page de présentation au scan du QR code */
+.demo-accueil { position: fixed; inset: 0; z-index: 9997; overflow-y: auto; background: #1D1736; color: #fff;
+  font: 16px/1.5 Lexend, system-ui, sans-serif; padding: 32px 22px calc(96px + env(safe-area-inset-bottom)); }
+.demo-accueil[hidden] { display: none; }
+.demo-acc-in { max-width: 460px; margin: 0 auto; }
+.demo-acc-marque { margin: 0 0 18px; font-size: 13px; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; color: #B9B6CC; }
+.demo-accueil h1 { margin: 0 0 16px; font-size: 40px; line-height: 1.05; font-weight: 800; letter-spacing: -1px; }
+.demo-accueil h1 span { color: #FFF200; }
+.demo-acc-intro { margin: 0 0 22px; font-size: 18px; color: #DCD9EA; }
+.demo-acc-etapes { margin: 0 0 28px; padding: 0; list-style: none; counter-reset: e; display: grid; gap: 12px; }
+.demo-acc-etapes li { counter-increment: e; position: relative; padding: 14px 14px 14px 56px; background: #2A2450; border-radius: 16px; color: #DCD9EA; }
+.demo-acc-etapes li::before { content: counter(e); position: absolute; left: 14px; top: 13px; width: 30px; height: 30px; border-radius: 50%;
+  background: #FFF200; color: #1D1736; font-weight: 800; display: flex; align-items: center; justify-content: center; }
+.demo-acc-etapes b { color: #fff; }
+#demo-go { width: 100%; min-height: 60px; border: 0; border-radius: 18px; background: #FFF200; color: #1D1736;
+  font: 800 20px Lexend, system-ui, sans-serif; cursor: pointer; }
+#demo-go:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+.demo-acc-note { margin: 14px 0 0; font-size: 14px; color: #B9B6CC; text-align: center; }

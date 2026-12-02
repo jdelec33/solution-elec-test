@@ -1,6 +1,7 @@
 User-agent: *
 Allow: /$
 Allow: /media/
+Allow: /google95ac787478b4a071.html
 Disallow: /depannage/
 Disallow: /transaction/
 Disallow: /copro/

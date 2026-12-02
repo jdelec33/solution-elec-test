@@ -63,3 +63,4 @@ body { padding-bottom: 64px; }
 .demo-inscrit { margin: 0 0 14px; font-size: 15px; color: #DCD9EA; }
 .demo-inscrit b { color: #fff; }
 #demo-autre { background: none; border: 0; padding: 0; color: #FFF200; font: inherit; text-decoration: underline; cursor: pointer; }
+.demo-acc-autres { color: #FFF200; font-weight: 700; }

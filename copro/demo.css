@@ -46,3 +46,20 @@ body { padding-bottom: 64px; }
 .demo-acc-note { margin: 14px 0 0; font-size: 14px; color: #B9B6CC; text-align: center; }
 #demo-pres { margin-left: 6px; min-height: 32px; padding: 4px 12px; border: 1px solid rgba(255,255,255,.5); border-radius: 999px;
   background: transparent; color: #fff; font: 600 13px Lexend, system-ui, sans-serif; cursor: pointer; }
+.demo-inscr { margin: 0 0 18px; padding: 20px; background: #fff; color: #1D1736; border-radius: 20px; display: grid; gap: 8px; }
+.demo-inscr[hidden] { display: none; }
+.demo-inscr-t { margin: 0 0 4px; font-size: 18px; font-weight: 800; }
+.demo-inscr label { font-size: 15px; font-weight: 700; }
+.demo-inscr input[type=email], .demo-inscr input[type=text] { width: 100%; box-sizing: border-box; min-height: 48px; padding: 10px 14px; margin-bottom: 6px;
+  border: 1.5px solid #4E5268; border-radius: 12px; font: 400 16px Lexend, system-ui, sans-serif; color: #1D1736; background: #fff; }
+.demo-inscr input:focus-visible { outline: 3px solid #1D1736; outline-offset: 2px; border-color: #1D1736; }
+.demo-inscr input[aria-invalid=true] { border-color: #C62828; }
+.demo-fac { font-weight: 400; color: #4E5268; }
+.demo-case { display: grid; grid-template-columns: 24px 1fr; gap: 10px; align-items: start; font-weight: 400 !important; font-size: 14px !important; line-height: 1.4; padding: 6px 0; cursor: pointer; }
+.demo-case input { width: 22px; height: 22px; margin: 1px 0 0; accent-color: #1D1736; }
+.demo-case a { color: #1D1736; font-weight: 700; }
+.demo-err { margin: 0; font-size: 14px; font-weight: 600; color: #C62828; }
+.demo-err[hidden] { display: none; }
+.demo-inscrit { margin: 0 0 14px; font-size: 15px; color: #DCD9EA; }
+.demo-inscrit b { color: #fff; }
+#demo-autre { background: none; border: 0; padding: 0; color: #FFF200; font: inherit; text-decoration: underline; cursor: pointer; }

@@ -64,3 +64,22 @@ body { padding-bottom: 64px; }
 .demo-inscrit b { color: #fff; }
 #demo-autre { background: none; border: 0; padding: 0; color: #FFF200; font: inherit; text-decoration: underline; cursor: pointer; }
 .demo-acc-autres { color: #FFF200; font-weight: 700; }
+/* bouton Commander du bandeau */
+#demo-cmd { margin-left: 6px; min-height: 32px; padding: 4px 14px; border: 0; border-radius: 999px; background: #FFF200; color: #1D1736; font: 700 13px Lexend, system-ui, sans-serif; cursor: pointer; }
+/* fenêtre d'offre */
+.demo-sec { background: transparent !important; color: #1D1736 !important; border: 1.5px solid #1D1736 !important; margin-top: 10px; }
+#demo-voir-offre, #demo-of-dem { display: block; width: 100%; min-height: 50px; border: 0; border-radius: 999px; background: #1D1736; color: #fff; font: 700 16px Lexend, system-ui, sans-serif; cursor: pointer; margin-top: 6px; }
+#demo-of-dem:disabled { opacity: .7; cursor: default; }
+.demo-offre .demo-carte { max-height: 92vh; overflow-y: auto; }
+.demo-of-sur { margin: 0 0 6px; font-size: 12px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: #4E5268; }
+.demo-offre h2 { margin: 0 0 14px; font-size: 22px; line-height: 1.2; }
+.demo-of-prix { display: grid; gap: 10px; margin: 0 0 14px; }
+.demo-of-prix p { margin: 0; padding: 12px 14px; border-radius: 14px; background: #FFF200; color: #1D1736; display: grid; gap: 2px; }
+.demo-of-prix p + p { background: #F6F4EE; }
+.demo-of-prix b { font-size: 26px; line-height: 1.1; }
+.demo-of-prix span { font-size: 14px; line-height: 1.4; }
+.demo-of-pts { margin: 0 0 16px; padding-left: 18px; font-size: 14px; line-height: 1.5; }
+.demo-of-pts li { margin-bottom: 4px; }
+.demo-of-ok { margin: 10px 0 0; padding: 10px 12px; border-radius: 12px; background: #E8F5EC; color: #14532D; font-size: 14px; font-weight: 600; }
+.demo-of-tel { display: block; margin-top: 12px; text-align: center; font-weight: 700; color: #1D1736; }
+#demo-cmd:focus-visible, #demo-of-dem:focus-visible, #demo-voir-offre:focus-visible { outline: 3px solid #1D1736; outline-offset: 3px; }

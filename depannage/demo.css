@@ -50,7 +50,7 @@ body { padding-bottom: 64px; }
 .demo-inscr[hidden] { display: none; }
 .demo-inscr-t { margin: 0 0 4px; font-size: 18px; font-weight: 800; }
 .demo-inscr label { font-size: 15px; font-weight: 700; }
-.demo-inscr input[type=email], .demo-inscr input[type=text] { width: 100%; box-sizing: border-box; min-height: 48px; padding: 10px 14px; margin-bottom: 6px;
+.demo-inscr input[type=email], .demo-inscr input[type=text], .demo-inscr select { width: 100%; box-sizing: border-box; min-height: 48px; padding: 10px 14px; margin-bottom: 6px;
   border: 1.5px solid #4E5268; border-radius: 12px; font: 400 16px Lexend, system-ui, sans-serif; color: #1D1736; background: #fff; }
 .demo-inscr input:focus-visible { outline: 3px solid #1D1736; outline-offset: 2px; border-color: #1D1736; }
 .demo-inscr input[aria-invalid=true] { border-color: #C62828; }

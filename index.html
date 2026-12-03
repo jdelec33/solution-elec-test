@@ -13,7 +13,7 @@
 <meta property="og:description" content="Solution Élec : 3 applis de dépannage électrique guidé pour agences immobilières (location, transaction) et copropriétés, conçues par JD Elec 33, électricien à Soulac-sur-Mer (Gironde). Essai gratuit en ligne.">
 <meta property="og:url" content="https://solution-elec.fr/">
 <meta property="og:image" content="https://solution-elec.fr/media/solution-elec-video.jpg">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://solution-elec.fr/#org", "name": "Solution Élec", "url": "https://solution-elec.fr/", "telephone": "+33695841700", "email": "contact@jdelec33.fr", "parentOrganization": {"@type": "LocalBusiness", "name": "JD Elec 33", "url": "https://jdelec33.fr/", "telephone": "+33695841700", "address": {"@type": "PostalAddress", "streetAddress": "21 rue Georges Mandel", "postalCode": "33780", "addressLocality": "Soulac-sur-Mer", "addressCountry": "FR"}}}, {"@type": "WebSite", "@id": "https://solution-elec.fr/#site", "url": "https://solution-elec.fr/", "name": "Solution Élec", "inLanguage": "fr-FR", "publisher": {"@id": "https://solution-elec.fr/#org"}}, {"@type": "SoftwareApplication", "name": "Solution Élec Location", "applicationCategory": "BusinessApplication", "operatingSystem": "Android, navigateur web", "url": "https://solution-elec.fr/depannage/", "description": "Pour les locataires, vacanciers et gestionnaires : dépannage électrique guidé, demande d'intervention envoyée à l'agence.", "publisher": {"@id": "https://solution-elec.fr/#org"}}, {"@type": "SoftwareApplication", "name": "Solution Élec Transaction", "applicationCategory": "BusinessApplication", "operatingSystem": "Android, navigateur web", "url": "https://solution-elec.fr/transaction/", "description": "Pour les agents et négociateurs immobiliers : l'électricité du bien chiffrée pendant la visite.", "publisher": {"@id": "https://solution-elec.fr/#org"}}, {"@type": "SoftwareApplication", "name": "Solution Élec Copro", "applicationCategory": "BusinessApplication", "operatingSystem": "Android, navigateur web", "url": "https://solution-elec.fr/copro/", "description": "Pour les syndics, gardiens et résidents : les pannes des parties communes signalées et suivies.", "publisher": {"@id": "https://solution-elec.fr/#org"}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://solution-elec.fr/#org", "name": "Solution Élec", "url": "https://solution-elec.fr/", "telephone": "+33695841700", "email": "contact@jdelec33.fr", "parentOrganization": {"@type": "LocalBusiness", "name": "JD Elec 33", "url": "https://jdelec33.fr/", "telephone": "+33695841700", "address": {"@type": "PostalAddress", "streetAddress": "21 rue Georges Mandel", "postalCode": "33780", "addressLocality": "Soulac-sur-Mer", "addressCountry": "FR"}}}, {"@type": "WebSite", "@id": "https://solution-elec.fr/#site", "url": "https://solution-elec.fr/", "name": "Solution Élec", "inLanguage": "fr-FR", "publisher": {"@id": "https://solution-elec.fr/#org"}}, {"@type": "SoftwareApplication", "name": "Solution Élec Location", "applicationCategory": "BusinessApplication", "operatingSystem": "Android, navigateur web", "url": "https://solution-elec.fr/depannage/", "description": "Pour les locataires, vacanciers et gestionnaires : dépannage électrique guidé, demande d'intervention envoyée à l'agence.", "offers": {"@type": "Offer", "price": "3.00", "priceCurrency": "EUR", "description": "3,00 € TTC par logement et par mois, révisable chaque année"}, "publisher": {"@id": "https://solution-elec.fr/#org"}}, {"@type": "SoftwareApplication", "name": "Solution Élec Transaction", "applicationCategory": "BusinessApplication", "operatingSystem": "Android, navigateur web", "url": "https://solution-elec.fr/transaction/", "description": "Pour les agents et négociateurs immobiliers : l'électricité du bien chiffrée pendant la visite.", "offers": {"@type": "Offer", "price": "4.90", "priceCurrency": "EUR", "description": "4,90 € TTC par agent et par mois (49 € maximum par agence), révisable chaque année"}, "publisher": {"@id": "https://solution-elec.fr/#org"}}, {"@type": "SoftwareApplication", "name": "Solution Élec Copro", "applicationCategory": "BusinessApplication", "operatingSystem": "Android, navigateur web", "url": "https://solution-elec.fr/copro/", "description": "Pour les syndics, gardiens et résidents : les pannes des parties communes signalées et suivies.", "offers": {"@type": "Offer", "price": "1.00", "priceCurrency": "EUR", "description": "1,00 € TTC par lot et par mois, révisable chaque année"}, "publisher": {"@id": "https://solution-elec.fr/#org"}}]}</script>
 <meta name="theme-color" content="#1D1736">
 <style>
 @font-face { font-family: Lexend; font-weight: 400; font-display: swap; src: url(depannage/fonts/lexend-latin-400-normal.woff2) format("woff2"); }
@@ -40,6 +40,26 @@ h1 span { color: var(--jaune); }
 .pour { margin: 0 0 12px; font-size: 15px; color: var(--ardoise); }
 .carte ul { margin: 0 0 20px; padding-left: 18px; font-size: 15px; }
 .carte li { margin-bottom: 6px; }
+.prix { margin: 0 0 18px; padding: 14px 16px; border-radius: 16px; background: var(--fond); border: 1px solid var(--trait); }
+.prix b { display: block; font-size: 30px; line-height: 1.1; letter-spacing: -.01em; }
+.prix span { display: block; font-size: 14px; color: var(--ardoise); margin-top: 4px; }
+.prix .opt { margin-top: 8px; padding-top: 8px; border-top: 1px dashed var(--trait); color: var(--nuit); font-weight: 600; }
+.tarifs { padding: 56px 0 24px; }
+.tarifs h2 { margin: 0 0 8px; font-size: clamp(26px, 3.4vw, 36px); }
+.tarifs .chapo { margin: 0 0 24px; color: var(--ardoise); max-width: 62ch; }
+.grille-t { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.t { background: #fff; border: 1px solid var(--trait); border-radius: 24px; padding: 24px; }
+.t .pastille { display: inline-block; margin-bottom: 14px; }
+.t .m { margin: 0; font-size: 40px; font-weight: 700; line-height: 1; letter-spacing: -.02em; }
+.t .u { margin: 6px 0 14px; color: var(--ardoise); font-size: 15px; }
+.t ul { margin: 0; padding-left: 18px; font-size: 15px; }
+.t li { margin-bottom: 6px; }
+.cta { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-top: 28px; }
+.cta a { display: inline-flex; align-items: center; min-height: 52px; padding: 0 24px; border-radius: 999px; font-weight: 700; text-decoration: none; }
+.cta .plein { background: var(--nuit); color: #fff; }
+.cta .ligne { border: 2px solid var(--nuit); color: var(--nuit); }
+.cta small { color: var(--ardoise); font-size: 14px; }
+@media (max-width: 900px) { .grille-t { grid-template-columns: 1fr; } }
 .bouton { margin-top: auto; display: flex; align-items: center; justify-content: center; min-height: 50px; border-radius: 999px; background: var(--nuit); color: #fff; font-weight: 700; }
 .carte:hover .bouton { background: #000; }
 .video { background: var(--nuit); color: #fff; padding: 56px 0; }
@@ -59,7 +79,7 @@ h1 span { color: var(--jaune); }
   <div class="wrap">
     <p class="marque">Solution Élec · Démonstrations</p>
     <h1>Trois applis pensées <span>par un électricien.</span></h1>
-    <p class="intro">Choisissez l'appli à essayer. Chaque démonstration s'ouvre dans votre navigateur, sans rien installer.</p>
+    <p class="intro">Choisissez l'appli à essayer. Chaque démonstration s'ouvre dans votre navigateur, sans rien installer. <a href="#tarifs" style="color:#FFF200;font-weight:700">Voir les tarifs</a></p>
   </div>
 </header>
 
@@ -75,6 +95,7 @@ h1 span { color: var(--jaune); }
         <li>Panne réglée souvent sans déplacement</li>
         <li>Sinon, récapitulatif à l'agence et à l'électricien</li>
       </ul>
+      <div class="prix"><b>3 € TTC</b><span>par logement et par mois, payés par le propriétaire</span><span class="opt">100 à 150 € économisés par intervention évitée</span></div>
       <span class="bouton">Essayer l'appli Location</span>
     </div>
   </a>
@@ -89,6 +110,7 @@ h1 span { color: var(--jaune); }
         <li>Diagnostic inséré : chaque anomalie chiffrée</li>
         <li>Estimation TTC pour l'acquéreur</li>
       </ul>
+      <div class="prix"><b>4,90 € TTC</b><span>par agent et par mois, 49 € maximum par agence</span><span class="opt">3 € TTC avec un engagement de 24 mois</span></div>
       <span class="bouton">Essayer l'appli Transaction</span>
     </div>
   </a>
@@ -103,10 +125,25 @@ h1 span { color: var(--jaune); }
         <li>Dossier complet transmis au syndic</li>
         <li>L'électricien attend le bon pour accord</li>
       </ul>
+      <div class="prix"><b>1 € TTC</b><span>par lot et par mois, payé par la copropriété</span><span class="opt">100 à 150 € économisés par déplacement inutile évité</span></div>
       <span class="bouton">Essayer l'appli Copro</span>
     </div>
   </a>
 </main>
+
+<section class="tarifs wrap" id="tarifs" aria-labelledby="t-tarifs">
+  <h2 id="t-tarifs">Tarifs</h2>
+  <p class="chapo">Abonnement mensuel. Mise en service et suivi assurés par Solution Élec. Prix TTC, révisables chaque année.</p>
+  <div class="grille-t">
+    <div class="t"><p class="pastille">Location</p><p class="m">3 €</p><p class="u">TTC par logement et par mois, payés par le propriétaire à l'agence, dont 1 € pour l'agence</p>
+      <ul><li>QR code sur chaque tableau électrique</li><li>Rien à installer pour le locataire</li><li>Demandes reçues avec un récapitulatif complet</li></ul></div>
+    <div class="t"><p class="pastille" style="background:#D90500;color:#fff">Transaction</p><p class="m">4,90 €</p><p class="u">TTC par agent et par mois, 49 € maximum par agence · 3 € TTC avec un engagement de 24 mois</p>
+      <ul><li>Estimations illimitées</li><li>PDF aux couleurs de l'agence</li><li>Diagnostic électrique inséré, chaque anomalie chiffrée</li></ul></div>
+    <div class="t"><p class="pastille" style="background:#00803B;color:#fff">Copro</p><p class="m">1 €</p><p class="u">TTC par lot et par mois, payé par la copropriété</p>
+      <ul><li>Affiche QR code dans le hall</li><li>Dossier complet transmis au syndic</li><li>Rien sans bon pour accord</li></ul></div>
+  </div>
+  <div class="cta"><a class="plein" href="mailto:contact@jdelec33.fr?subject=Solution%20%C3%89lec%20-%20demande%20d%27abonnement">Demander à être équipé</a><a class="ligne" href="tel:+33695841700">06 95 84 17 00</a></div>
+</section>
 
 <section class="video" aria-labelledby="t-video">
   <div class="wrap">

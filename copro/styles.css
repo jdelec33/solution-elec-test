@@ -1361,3 +1361,11 @@ body.prof-locataire .rassure-court{display:none}
 body.prof-locataire.prof-open .panne-xl{margin-top:12px}
 body.prof-locataire.prof-open #s-home .hero{padding-bottom:22px}
 body.prof-locataire.prof-open .hero-loc{padding-top:40px}
+/* copropriété : proposition du dépannage guidé pour le logement de l'occupant */
+.offre-occ{background:linear-gradient(135deg,#FFFFFF 0%,#F3F7FF 100%);border:0;border-radius:20px;box-shadow:var(--ombre-douce)}
+.offre-occ .oo-k{display:inline-block;font:800 11.5px var(--f-body);letter-spacing:.1em;text-transform:uppercase;color:var(--action-fonce);background:var(--action-doux);padding:5px 10px;border-radius:99px}
+.offre-occ h2{font:800 20px/1.2 var(--f-display);margin:10px 0 6px}
+.offre-occ .oo-prix{margin:10px 0 4px;font-size:15px}.offre-occ .oo-prix b{font:800 26px var(--f-display);color:var(--action)}
+.offre-occ .oo-prix small{display:block;color:var(--ardoise);font-size:12.5px}
+.offre-occ .oo-k{display:inline-block!important;width:auto!important;align-self:flex-start}
+.offre-occ .btn.primary{color:#fff!important;display:flex;align-items:center;justify-content:center;text-decoration:none;min-height:52px}

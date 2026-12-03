@@ -5,7 +5,6 @@ Allow: /google95ac787478b4a071.html
 Disallow: /depannage/
 Disallow: /transaction/
 Disallow: /copro/
-Disallow: /appli-test/
 Disallow: /demo-legal/
 
 Sitemap: https://solution-elec.fr/sitemap.xml

@@ -1369,3 +1369,23 @@ body.prof-locataire.prof-open .hero-loc{padding-top:40px}
 .offre-occ .oo-prix small{display:block;color:var(--ardoise);font-size:12.5px}
 .offre-occ .oo-k{display:inline-block!important;width:auto!important;align-self:flex-start}
 .offre-occ .btn.primary{color:#fff!important;display:flex;align-items:center;justify-content:center;text-decoration:none;min-height:52px}
+
+/* ============ LANGUES (03/12/2026) : sélecteur FR / EN / DE / ES, voix et recherche libre en français seulement ============ */
+.hero-act{display:flex;align-items:center;gap:8px}
+.lang-sel{display:inline-flex;gap:2px;padding:3px;border-radius:999px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);backdrop-filter:blur(8px)}
+.lang-sel button{min-width:34px;height:30px;padding:0 6px;border:0;border-radius:999px;background:transparent;color:#fff;font:600 12px/1 Manrope,Inter,system-ui,sans-serif;letter-spacing:.04em;cursor:pointer}
+.lang-sel button.on{background:#fff;color:var(--brun,#1F1B16)}
+.lang-sel button:focus-visible{outline:2px solid var(--action,#2E6BE6);outline-offset:1px}
+.wl-lang{position:absolute;top:calc(12px + env(safe-area-inset-top,0px));right:14px;z-index:5;background:#fff;border-color:var(--trait,#e6ded2)}
+.wl-lang button{color:var(--brun,#1F1B16)}
+.wl-lang button.on{background:var(--action,#2E6BE6);color:#fff}
+#s-welcome{position:relative}
+body.lang-etr #h-panne-voix,body.lang-etr #dp-voice,body.lang-etr #dp-desc,body.lang-etr #dp-reprise,body.lang-etr #dp-reprise-box{display:none!important}
+/* bienvenue sur fond crème : titres et textes en brun (ils étaient restés blancs depuis la refonte) */
+.welcome .brandname,.welcome h1,.welcome h2,.welcome .wl-q{color:var(--brun)}
+.welcome .tagline,.welcome .wl-step p,.welcome .check{color:#5B5348}
+.welcome .check a{color:var(--action)}
+.welcome .lj-txt small{color:#6B6357}
+.welcome .wl-step h2{color:var(--brun)}
+#s-welcome .wl-slides{padding-top:44px}
+.welcome .dots span{background:#D9CFC2}.welcome .dots span.on{background:var(--action)}

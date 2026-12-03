@@ -1241,3 +1241,123 @@ h3.sec{font:700 16px var(--f-display);color:var(--noir);margin:6px 0 -2px}
   .pb-ico svg{animation:none!important}
   .home > *,#dp-content > *,.choices > .choice,.screen > .content{animation:none!important}
 }
+
+/* =====================================================================================
+   REFONTE DU 03/12/2026 : « Atelier pastel », bouton bleu
+   Fond crème, vraie photo de tableau à l'accueil, pastels pêche et sauge, un seul bleu pour agir.
+   Plus de violet nuit ni de jaune fluo. Titres Manrope, textes Inter.
+   ===================================================================================== */
+@font-face{font-family:"Manrope";src:url(fonts/manrope-latin-600-normal.woff2) format("woff2");font-weight:500 600;font-display:swap}
+@font-face{font-family:"Manrope";src:url(fonts/manrope-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Manrope";src:url(fonts/manrope-latin-800-normal.woff2) format("woff2");font-weight:800 900;font-display:swap}
+@font-face{font-family:"Inter";src:url(fonts/inter-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Inter";src:url(fonts/inter-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Inter";src:url(fonts/inter-latin-600-normal.woff2) format("woff2");font-weight:600 700;font-display:swap}
+:root{
+  --action:#2E6BE6; --action-fonce:#1F55C4; --action-doux:#E2ECFB;
+  --peche:#FFE7D9; --sauge:#E2F0E6; --creme:#FAF6EF; --brun:#1F1B16;
+  --jaune:var(--action); --jaune-fonce:var(--action-fonce); --jaune-doux:var(--peche);
+  --noir:var(--brun); --noir-2:#3A332B; --encre:var(--brun); --ardoise:#6E655A;
+  --vert:#3FA46A; --vert-fonce:#2B7F50; --vert-doux:var(--sauge);
+  --rouge:#C8321F; --rouge-fonce:#A3281A; --rouge-doux:#FFE9E4;
+  --fond:var(--creme); --carte:#FFFFFF; --trait:#EFE6DA; --trait-fort:#DCCFBD; --panel2:#F3ECE2;
+  --f-display:"Manrope",system-ui,-apple-system,"Roboto",sans-serif;
+  --f-body:"Inter",system-ui,-apple-system,"Roboto",sans-serif;
+  --r-action:18px; --r-choix:16px; --r-bloc:18px;
+  --ombre-douce:0 1px 2px rgba(40,30,20,.05),0 8px 18px -12px rgba(40,30,20,.28);
+  --ombre-btn:0 10px 22px -10px rgba(46,107,230,.6);
+}
+html,body{background:var(--fond);color:var(--encre);font-family:var(--f-body)}
+::selection{background:var(--action-doux);color:var(--brun)}
+:focus-visible{outline:3px solid var(--action);outline-offset:2px;box-shadow:none}
+input:focus,select:focus,textarea:focus{border-color:var(--action);box-shadow:0 0 0 3px var(--action-doux)}
+a{color:var(--action-fonce)}
+
+/* boutons : bleu plein, ombre douce, s'enfoncent légèrement */
+.btn{border:1.5px solid var(--trait);border-radius:16px;box-shadow:none}
+.btn.primary{background:var(--action);color:#fff;border:0;box-shadow:var(--ombre-btn)}
+.btn.primary:active{transform:scale(.97);box-shadow:none;background:var(--action-fonce)}
+.btn.ghost:active,.icon-btn:active{background:var(--peche)}
+.seg button.on{background:var(--brun);border-color:var(--brun);color:#fff}
+.check input{accent-color:var(--action)}
+#dp-torch.on,.cam-btn.pulse{background:var(--action);color:#fff;border-color:var(--action)}
+
+/* en-têtes : clairs, sans bandeau sombre */
+.hero{background:var(--creme);color:var(--brun);border-radius:0 0 26px 26px}
+.hero .brandname{color:var(--brun)}
+.brandname .pn{background:var(--peche);color:#9A3B1A}
+.icon-btn.glass{background:#fff;border-color:var(--trait);color:var(--brun)}
+.logo-jd .lj-mark{background:#fff;box-shadow:0 2px 8px rgba(40,30,20,.12)}
+.logo-jd .lj-txt b{color:var(--brun)}.logo-jd .lj-txt small{color:var(--ardoise)}
+.prof-switch button.on{background:var(--brun);color:#fff}
+
+/* tuiles et listes : cartes blanches douces */
+.tile,.tile-demo,.ag-tiles .tile{border:0;border-radius:var(--r-bloc);box-shadow:var(--ombre-douce)}
+.tile:active{transform:scale(.985)}
+.tile-ico,.tile-demo .tile-ico,.tile-main .tile-ico{background:var(--peche);color:var(--brun);border-radius:13px}
+.tiles .tile:nth-child(2n) .tile-ico{background:var(--sauge)}
+.tile-main.principale{background:var(--action);border:0;box-shadow:var(--ombre-btn);color:#fff}
+.tile-main.principale h2,.tile-main.principale p{color:#fff}
+.tile-main.principale .tile-ico{background:rgba(255,255,255,.22);color:#fff}
+.tile-main.principale:active{transform:scale(.98);box-shadow:none}
+.dem,.visit,.imm{border:0;box-shadow:var(--ombre-douce)}
+
+/* ---------- accueil locataire : photo du tableau plein écran, gros bouton bleu ---------- */
+body.prof-locataire #s-home .hero{position:relative;overflow:hidden;color:#fff;min-height:400px;
+  background:linear-gradient(180deg,rgba(25,18,10,.55) 0%,rgba(25,18,10,.20) 38%,rgba(25,18,10,.80) 100%),url(img/accueil-tableau.jpg) center 28%/cover;
+  border-radius:0 0 34px 34px;padding-bottom:96px}
+body.prof-locataire #s-home .hero .brandname{color:#fff;font-size:22px;margin-top:6px;text-shadow:0 2px 12px rgba(0,0,0,.35)}
+body.prof-locataire #s-home .logo-jd .lj-txt b{color:#fff}body.prof-locataire #s-home .logo-jd .lj-txt small{color:#F1E7DC}
+body.prof-locataire #s-home .icon-btn.glass{background:rgba(255,255,255,.18);border-color:rgba(255,255,255,.35);color:#fff;backdrop-filter:blur(8px)}
+.hero-loc{display:none}
+body.prof-locataire .hero-loc{display:block;margin-top:auto;padding-top:96px}
+.hl-t{font:800 31px/1.06 var(--f-display);letter-spacing:-.02em;color:#fff;margin:0;max-width:300px;text-shadow:0 2px 14px rgba(0,0,0,.35)}
+.hl-s{font:500 14.5px var(--f-body);color:#F4EBDF;margin:8px 0 0}
+body.prof-locataire .panne-xl{position:relative;z-index:2;margin-top:-82px;display:flex;flex-direction:column;gap:12px}
+.panne-btn,body.prof-locataire .panne-btn{flex-direction:row;justify-content:flex-start;gap:16px;min-height:0;padding:20px 18px;border:0;border-radius:24px;
+  background:var(--action);color:#fff;box-shadow:0 18px 32px -14px rgba(46,107,230,.75);text-align:left;font:inherit;position:relative}
+.panne-btn::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:0 0 0 0 rgba(46,107,230,.45);animation:halo 3.2s ease-out 1.2s infinite;pointer-events:none}
+@keyframes halo{0%{box-shadow:0 0 0 0 rgba(46,107,230,.45)}70%,100%{box-shadow:0 0 0 14px rgba(46,107,230,0)}}
+.panne-btn:active{transform:scale(.97);box-shadow:0 6px 14px -8px rgba(46,107,230,.7);animation:none}
+.pb-ico{flex:none;width:60px;height:60px;border-radius:18px;background:rgba(255,255,255,.22);color:#fff;display:grid;place-items:center}
+.pb-ico svg{width:30px;height:30px;fill:#fff;stroke:none}
+.pb-txt b{display:block;font:800 27px/1.05 var(--f-display);letter-spacing:-.02em;color:#fff}
+.pb-txt small{display:block;font:600 13.5px var(--f-body);color:rgba(255,255,255,.88);margin-top:4px}
+@keyframes respire{0%,100%{transform:scale(1)}50%{transform:scale(1.025)}}
+.panne-voix{background:#fff;border:0;border-radius:var(--r-action);box-shadow:var(--ombre-douce);color:var(--brun);font-weight:700}
+.panne-voix svg{background:var(--peche);border-radius:12px;padding:7px;width:36px;height:36px;box-sizing:border-box}
+.panne-voix:active{background:var(--peche)}
+.lien-qr{border:0;border-radius:var(--r-action);background:#fff;box-shadow:var(--ombre-douce);color:var(--brun);font-weight:700}
+.lien-qr svg{background:var(--sauge);border-radius:12px;padding:7px;width:36px;height:36px;box-sizing:border-box}
+body.prof-locataire .rassure-court{display:none}
+.urgence-accueil{background:var(--rouge-doux);border:0;border-radius:14px;color:var(--rouge-fonce)}
+
+/* ---------- dépannage ---------- */
+.q,.q.big{font-family:var(--f-display);font-weight:800;color:var(--brun)}
+.choice{border:1.5px solid var(--trait);border-radius:var(--r-choix);background:#fff;box-shadow:none;font-family:var(--f-display);font-weight:700}
+.choice .num{background:var(--peche);color:#9A3B1A}
+.choice:active{background:var(--action-doux);border-color:var(--action)}
+.choice:active .num{background:var(--action);color:#fff}
+.mic-big.mic-mini{background:var(--action);color:#fff}
+.aide{background:var(--peche);border:0;border-radius:18px}
+.avatar{background:var(--action);color:#fff}
+.mod.ici{border-color:var(--action);background:var(--action)}
+.mod.ici i{background:#fff}
+.mod.bout.intervention{border-color:var(--action)}.mod.bout.intervention i{background:var(--action)}
+.result-card{border:0;border-top:6px solid var(--brun);box-shadow:var(--ombre-douce);border-radius:20px}
+.result-card.intervention{border-top-color:var(--action)}
+.result-card.intervention .tag{background:var(--action);color:#fff}
+.charge{border:0;box-shadow:var(--ombre-douce)}
+.welcome{background:var(--creme);color:var(--brun)}
+.wl-step>b{background:var(--action);color:#fff}
+.welcome .choice{background:#fff;border:1.5px solid var(--trait);color:var(--brun)}
+.welcome .choice.on{background:var(--action-doux);color:var(--brun);border-color:var(--action)}
+.welcome .choice.on::after{color:var(--action)}
+.welcome .btn.primary{background:var(--action);color:#fff;border:0;box-shadow:var(--ombre-btn)}
+.dots span.on{background:var(--action)}
+.welcome .check input{accent-color:var(--action)}
+@media (prefers-reduced-motion:reduce){.panne-btn::after{animation:none}}
+/* sélecteur de profil ouvert : le bouton ne chevauche plus la photo, pour ne rien masquer */
+body.prof-locataire.prof-open .panne-xl{margin-top:12px}
+body.prof-locataire.prof-open #s-home .hero{padding-bottom:22px}
+body.prof-locataire.prof-open .hero-loc{padding-top:40px}

@@ -6,6 +6,6 @@ Disallow: /depannage/
 Disallow: /transaction/
 Disallow: /copro/
 Disallow: /demo-legal/
+Disallow: /app/
 
 Sitemap: https://solution-elec.fr/sitemap.xml
-Disallow: /app/

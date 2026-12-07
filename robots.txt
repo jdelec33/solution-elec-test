@@ -8,3 +8,4 @@ Disallow: /copro/
 Disallow: /demo-legal/
 
 Sitemap: https://solution-elec.fr/sitemap.xml
+Disallow: /app/

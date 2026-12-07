@@ -1,6 +1,8 @@
 <!doctype html>
 <html lang="fr">
 <head>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Solution Élec – Applis de dépannage électrique pour agences immobilières et copropriétés</title>
@@ -84,6 +86,18 @@ h1 span { color: #BFD4FF; }
 .pied p { margin: 0 0 8px; }
 @media (max-width: 900px) { .applis { grid-template-columns: 1fr; max-width: 520px; margin-left: auto; margin-right: auto; } .visuel { height: 240px; } }
 @media (prefers-reduced-motion: reduce) { .carte { transition: none; } .carte:hover { transform: none; } }
+.args { padding: 56px 0 8px; }
+.args h2 { font-size: clamp(28px, 4vw, 40px); line-height: 1.15; margin: 0 0 10px; }
+.args .chapo { margin: 0 0 24px; color: var(--ardoise); max-width: 64ch; }
+.grille-a { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.a { background: #fff; border: 1px solid var(--trait); border-radius: 20px; padding: 20px 22px; }
+.a .chiffre { display: block; font: 800 30px/1.1 Manrope, Lexend, system-ui, sans-serif; color: var(--bleu); margin-bottom: 6px; }
+.a h3 { margin: 0 0 6px; font-size: 18px; }
+.a p { margin: 0; font-size: 15px; color: var(--ardoise); }
+.a .src { display: block; margin-top: 8px; font-size: 12.5px; color: #8A8478; }
+.a .src a { color: inherit; }
+.edf { margin-top: 16px; padding: 18px 22px; border-radius: 20px; background: #EAF1FE; border: 1px solid #C9DAFB; font-size: 16px; }
+@media (max-width: 900px) { .grille-a { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body>
@@ -150,6 +164,20 @@ h1 span { color: #BFD4FF; }
   </a>
 </main>
 
+<section class="args wrap" id="pourquoi" aria-labelledby="t-args">
+  <h2 id="t-args">Pourquoi les agences et les syndics l'adoptent</h2>
+  <p class="chapo">Beaucoup de pannes se règlent sans électricien. Les autres arrivent chez le gestionnaire avec un dossier complet, et rien n'est facturé sans son accord.</p>
+  <div class="grille-a">
+    <div class="a"><span class="chiffre">150 à 250 €</span><h3>Le prix d'un dépannage simple</h3><p>Souvent pour un disjoncteur qui saute, que l'occupant remet lui-même en suivant l'appli, sans outil.</p><span class="src">Source : <a href="https://www.quelleenergie.fr/travaux-energetique/depannage-electricite" rel="noopener noreferrer">Quelle Énergie</a></span></div>
+    <div class="a"><span class="chiffre">83 %</span><h3>des installations de plus de 15 ans</h3><p>ont au moins une anomalie. L'appli Transaction chiffre les travaux pendant la visite, avant l'offre.</p><span class="src">Source : <a href="https://www.senat.fr/questions/base/2024/qSEQ241102340.html" rel="noopener noreferrer">ONSE, cité par le Sénat</a></span></div>
+    <div class="a"><span class="chiffre">90 %</span><h3>des parties communes</h3><p>présentent une anomalie électrique, sans diagnostic obligatoire. L'appli Copro les signale et les suit, immeuble par immeuble.</p><span class="src">Source : <a href="https://www.senat.fr/questions/base/2024/qSEQ241102340.html" rel="noopener noreferrer">Sénat</a></span></div>
+    <div class="a"><span class="chiffre">0 €</span><h3>engagé sans accord</h3><p>Chaque intervention attend le bon pour accord de l'agence ou du syndic, puis le devis écrit de l'électricien, obligatoire dès le premier euro.</p></div>
+    <div class="a"><span class="chiffre">iPhone et Android</span><h3>Rien à installer pour l'occupant</h3><p>Le QR code du tableau ouvre le dépannage guidé dans le navigateur, en français, anglais, allemand et espagnol.</p></div>
+    <div class="a"><span class="chiffre">Prix vérifiés</span><h3>Des estimations crédibles</h3><p>Les prix de référence des estimations sont comparés aux moyennes publiées en France et revus chaque année.</p></div>
+  </div>
+  <p class="edf"><b>Et l'assistance dépannage des fournisseurs d'énergie ?</b> Solution Élec n'est pas une assurance : elle évite le déplacement inutile, prévient le gestionnaire et fait payer le bon payeur. Les deux se complètent.</p>
+</section>
+
 <section class="tarifs wrap" id="tarifs" aria-labelledby="t-tarifs">
   <h2 id="t-tarifs">Tarifs</h2>
   <p class="chapo">Abonnement mensuel. Mise en service et suivi assurés par Solution Élec. Prix TTC, révisables chaque année.</p>
@@ -177,10 +205,6 @@ h1 span { color: #BFD4FF; }
   <p><b>Contacter Solution Élec</b> · 06 95 84 17 00 · <a href="mailto:jdelec33@gmail.com">jdelec33@gmail.com</a> · <a href="https://jdelec33.fr/solution-elec.html">jdelec33.fr</a></p>
   <p>Démonstrations accessibles jusqu'au 1er février 2027. <a href="demo-legal/conditions.html">Conditions d'utilisation</a> · <a href="demo-legal/confidentialite.html">Politique de confidentialité</a></p>
 </footer>
-<script>
-(function(){var r=document.getElementById("nb");if(!r)return;var f=new Intl.NumberFormat("fr-FR");
-function m(){var n=+r.value;document.getElementById("nb-v").textContent=f.format(n);document.getElementById("gain-v").textContent=f.format(n*12)+" €";}
-r.addEventListener("input",m);m();})();
-</script>
+<script src="media/simulateur.js" defer></script>
 </body>
 </html>
